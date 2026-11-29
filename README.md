@@ -5,9 +5,9 @@
 - 📫 How to reach me ...
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C132%20hrs%2031%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C134%20hrs%2032%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-95%20hrs%2027%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-97%20hrs%2045%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
 
@@ -50,47 +50,47 @@ Sunday                   152 commits         █░░░░░░░░░░�
 🕑︎ Time Zone: Europe/Vienna
 
 💬 Programming Languages: 
-Go                       15 hrs 1 min        ████████░░░░░░░░░░░░░░░░░   33.79 % 
-Markdown                 11 hrs 26 mins      ██████░░░░░░░░░░░░░░░░░░░   25.74 % 
-YAML                     8 hrs 41 mins       █████░░░░░░░░░░░░░░░░░░░░   19.54 % 
-Other                    2 hrs 18 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.17 % 
-Bash                     2 hrs 11 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.93 % 
+Go                       14 hrs 1 min        █████████░░░░░░░░░░░░░░░░   36.15 % 
+Markdown                 8 hrs 58 mins       ██████░░░░░░░░░░░░░░░░░░░   23.15 % 
+YAML                     6 hrs 53 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.76 % 
+Other                    2 hrs 26 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.29 % 
+JavaScript               1 hr 21 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.52 % 
 
 🔥 Editors: 
-VS Code                  44 hrs 28 mins      █████████████████████████   100.00 % 
+VS Code                  38 hrs 46 mins      █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-badges                   24 hrs 56 mins      ██████████████░░░░░░░░░░░   56.08 % 
-dps                      10 hrs 43 mins      ██████░░░░░░░░░░░░░░░░░░░   24.11 % 
-02-ai                    3 hrs 2 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.86 % 
-zzz-symlinks-to-config   1 hr 55 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.31 % 
-stack                    1 hr 37 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.67 % 
+badges                   24 hrs 56 mins      ████████████████░░░░░░░░░   64.31 % 
+02-ai                    3 hrs 33 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.16 % 
+dps                      3 hrs 13 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.33 % 
+zzz-symlinks-to-config   2 hrs 10 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.61 % 
+template-golang-cli      1 hr 36 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.15 % 
 
 💻 Operating System: 
-WSL                      44 hrs 17 mins      █████████████████████████   99.59 % 
-Linux                    10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.41 % 
+WSL                      38 hrs 35 mins      █████████████████████████   99.53 % 
+Linux                    10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.47 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 40 hrs 12 mins (90.4%)
+⏱ AI Coding Time: 34 hrs 31 mins (89.05%)
 
-✍️ 3,529 lines written by AI, 255 lines written by hand (93.26% AI-written)
+✍️ 3,343 lines written by AI, 264 lines written by hand (92.68% AI-written)
 
-🔤 35,988,564 Input Tokens, 519,058 Output Tokens
+🔤 32,035,503 Input Tokens, 469,109 Output Tokens
 
-💵 $19.55 Estimated AI Cost This Week
+💵 $17.43 Estimated AI Cost This Week
 
-🧠 18 AI Sessions, 81 AI Prompts
+🧠 25 AI Sessions, 88 AI Prompts
 
-Qwen                     3,539 lines         █████████████████████████   100.00 % 
+Qwen                     3,344 lines         █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 93.26% of written lines came from AI
-📝 Concise Prompter — average 105 characters per prompt
+🤖 AI-Driven — 92.68% of written lines came from AI
+📝 Concise Prompter — average 89 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 8.95% of changed lines were hand-edited
+🚀 High AI Trust — 9.65% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Shell** 
@@ -110,7 +110,7 @@ JavaScript               1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Stelzi79/Stelzi79/main/assets/bar_graph.png)
 
 
- Last Updated on 28/11/2026 08:41:47 UTC
+ Last Updated on 29/11/2026 08:18:14 UTC
 <!--END_SECTION:waka-->
 
 <!---
