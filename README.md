@@ -5,17 +5,17 @@
 - 📫 How to reach me ...
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C134%20hrs%2032%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C136%20hrs%2031%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-97%20hrs%2045%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-100%20hrs%203%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 188.3 kB Used in GitHub's Storage 
+> 📦 188.4 kB Used in GitHub's Storage 
  > 
-> 🏆 810 Contributions in the Year 2026
+> 🏆 811 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -26,19 +26,19 @@
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                997 commits         █████░░░░░░░░░░░░░░░░░░░░   21.89 % 
+🌞 Morning                998 commits         █████░░░░░░░░░░░░░░░░░░░░   21.91 % 
 🌆 Daytime                525 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.53 % 
-🌃 Evening                2002 commits        ███████████░░░░░░░░░░░░░░   43.96 % 
-🌙 Night                  1030 commits        ██████░░░░░░░░░░░░░░░░░░░   22.62 % 
+🌃 Evening                2002 commits        ███████████░░░░░░░░░░░░░░   43.95 % 
+🌙 Night                  1030 commits        ██████░░░░░░░░░░░░░░░░░░░   22.61 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   280 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.15 % 
-Tuesday                  993 commits         █████░░░░░░░░░░░░░░░░░░░░   21.81 % 
+Monday                   281 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.17 % 
+Tuesday                  993 commits         █████░░░░░░░░░░░░░░░░░░░░   21.80 % 
 Wednesday                645 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.16 % 
-Thursday                 1501 commits        ████████░░░░░░░░░░░░░░░░░   32.96 % 
-Friday                   605 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.29 % 
+Thursday                 1501 commits        ████████░░░░░░░░░░░░░░░░░   32.95 % 
+Friday                   605 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.28 % 
 Saturday                 378 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.30 % 
 Sunday                   152 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   03.34 % 
 ```
@@ -50,47 +50,47 @@ Sunday                   152 commits         █░░░░░░░░░░�
 🕑︎ Time Zone: Europe/Vienna
 
 💬 Programming Languages: 
-Go                       14 hrs 1 min        █████████░░░░░░░░░░░░░░░░   36.15 % 
-Markdown                 8 hrs 58 mins       ██████░░░░░░░░░░░░░░░░░░░   23.15 % 
-YAML                     6 hrs 53 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.76 % 
-Other                    2 hrs 26 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.29 % 
-JavaScript               1 hr 21 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.52 % 
+Go                       10 hrs 2 mins       ████████░░░░░░░░░░░░░░░░░   30.35 % 
+YAML                     8 hrs 6 mins        ██████░░░░░░░░░░░░░░░░░░░   24.51 % 
+Markdown                 7 hrs 45 mins       ██████░░░░░░░░░░░░░░░░░░░   23.45 % 
+Other                    1 hr 53 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.70 % 
+Bash                     1 hr 12 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.68 % 
 
 🔥 Editors: 
-VS Code                  38 hrs 46 mins      █████████████████████████   100.00 % 
+VS Code                  33 hrs 3 mins       █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-badges                   24 hrs 56 mins      ████████████████░░░░░░░░░   64.31 % 
-02-ai                    3 hrs 33 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.16 % 
-dps                      3 hrs 13 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.33 % 
-zzz-symlinks-to-config   2 hrs 10 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.61 % 
-template-golang-cli      1 hr 36 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.15 % 
+badges                   23 hrs 13 mins      ██████████████████░░░░░░░   70.26 % 
+02-ai                    1 hr 58 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.97 % 
+zzz-symlinks-to-config   1 hr 49 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.50 % 
+template-golang-cli      1 hr 36 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.87 % 
+stack                    1 hr 25 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.30 % 
 
 💻 Operating System: 
-WSL                      38 hrs 35 mins      █████████████████████████   99.53 % 
-Linux                    10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.47 % 
+WSL                      32 hrs 52 mins      █████████████████████████   99.45 % 
+Linux                    10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.55 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 34 hrs 31 mins (89.05%)
+⏱ AI Coding Time: 28 hrs 41 mins (86.82%)
 
-✍️ 3,343 lines written by AI, 264 lines written by hand (92.68% AI-written)
+✍️ 2,166 lines written by AI, 264 lines written by hand (89.14% AI-written)
 
-🔤 32,035,503 Input Tokens, 469,109 Output Tokens
+🔤 27,522,154 Input Tokens, 389,225 Output Tokens
 
-💵 $17.43 Estimated AI Cost This Week
+💵 $14.93 Estimated AI Cost This Week
 
-🧠 25 AI Sessions, 88 AI Prompts
+🧠 25 AI Sessions, 72 AI Prompts
 
-Qwen                     3,344 lines         █████████████████████████   100.00 % 
+Qwen                     2,167 lines         █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 92.68% of written lines came from AI
-📝 Concise Prompter — average 89 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 9.65% of changed lines were hand-edited
+🤖 AI-Driven — 89.14% of written lines came from AI
+📝 Concise Prompter — average 102 characters per prompt
+🔁 Iterative Prompter — average 3 prompts per session
+🚀 High AI Trust — 14.14% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Shell** 
@@ -110,7 +110,7 @@ JavaScript               1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Stelzi79/Stelzi79/main/assets/bar_graph.png)
 
 
- Last Updated on 29/11/2026 08:18:14 UTC
+ Last Updated on 30/11/2026 09:26:33 UTC
 <!--END_SECTION:waka-->
 
 <!---
