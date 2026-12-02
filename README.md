@@ -5,9 +5,9 @@
 - 📫 How to reach me ...
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C139%20hrs%2057%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C143%20hrs%2059%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-103%20hrs%2022%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-107%20hrs%2052%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
 
@@ -15,7 +15,7 @@
 
 > 📦 188.5 kB Used in GitHub's Storage 
  > 
-> 🏆 813 Contributions in the Year 2026
+> 🏆 815 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -26,21 +26,21 @@
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                998 commits         █████░░░░░░░░░░░░░░░░░░░░   21.90 % 
+🌞 Morning                999 commits         █████░░░░░░░░░░░░░░░░░░░░   21.91 % 
 🌆 Daytime                527 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.56 % 
-🌃 Evening                2002 commits        ███████████░░░░░░░░░░░░░░   43.93 % 
-🌙 Night                  1030 commits        ██████░░░░░░░░░░░░░░░░░░░   22.60 % 
+🌃 Evening                2003 commits        ███████████░░░░░░░░░░░░░░   43.94 % 
+🌙 Night                  1030 commits        ██████░░░░░░░░░░░░░░░░░░░   22.59 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   281 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.17 % 
-Tuesday                  995 commits         █████░░░░░░░░░░░░░░░░░░░░   21.83 % 
-Wednesday                645 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.15 % 
-Thursday                 1501 commits        ████████░░░░░░░░░░░░░░░░░   32.94 % 
-Friday                   605 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.28 % 
+Monday                   281 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.16 % 
+Tuesday                  995 commits         █████░░░░░░░░░░░░░░░░░░░░   21.82 % 
+Wednesday                647 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.19 % 
+Thursday                 1501 commits        ████████░░░░░░░░░░░░░░░░░   32.92 % 
+Friday                   605 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.27 % 
 Saturday                 378 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.29 % 
-Sunday                   152 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   03.34 % 
+Sunday                   152 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   03.33 % 
 ```
 
 
@@ -50,47 +50,49 @@ Sunday                   152 commits         █░░░░░░░░░░�
 🕑︎ Time Zone: Europe/Vienna
 
 💬 Programming Languages: 
-Go                       8 hrs 43 mins       ███████░░░░░░░░░░░░░░░░░░   28.10 % 
-Markdown                 7 hrs 37 mins       ██████░░░░░░░░░░░░░░░░░░░   24.60 % 
-YAML                     7 hrs 37 mins       ██████░░░░░░░░░░░░░░░░░░░   24.57 % 
-Other                    2 hrs 5 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.72 % 
-Bash                     1 hr 22 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.43 % 
+Markdown                 9 hrs 21 mins       ███████░░░░░░░░░░░░░░░░░░   29.70 % 
+Go                       7 hrs 6 mins        ██████░░░░░░░░░░░░░░░░░░░   22.59 % 
+YAML                     5 hrs 56 mins       █████░░░░░░░░░░░░░░░░░░░░   18.86 % 
+JSON                     2 hrs 21 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.50 % 
+Other                    2 hrs 11 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.98 % 
 
 🔥 Editors: 
-VS Code                  31 hrs 1 min        █████████████████████████   100.00 % 
+VS Code                  31 hrs 29 mins      █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-badges                   22 hrs 50 mins      ██████████████████░░░░░░░   73.61 % 
-zzz-symlinks-to-config   2 hrs 3 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.65 % 
-02-ai                    2 hrs 1 min         ██░░░░░░░░░░░░░░░░░░░░░░░   06.54 % 
-template-golang-cli      1 hr 36 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.19 % 
-data                     1 hr 1 min          █░░░░░░░░░░░░░░░░░░░░░░░░   03.29 % 
+badges                   19 hrs 35 mins      ████████████████░░░░░░░░░   62.20 % 
+zzz-symlinks-to-config   3 hrs 37 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.50 % 
+02-ai                    2 hrs 32 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.10 % 
+template-golang-cli      1 hr 37 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.18 % 
+data                     1 hr 1 min          █░░░░░░░░░░░░░░░░░░░░░░░░   03.24 % 
 
 💻 Operating System: 
-WSL                      30 hrs 54 mins      █████████████████████████   99.58 % 
-Linux                    7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.42 % 
+WSL                      30 hrs 33 mins      ████████████████████████░   97.06 % 
+Windows                  41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.19 % 
+Linux                    14 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.74 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 28 hrs 37 mins (92.27%)
+⏱ AI Coding Time: 27 hrs 37 mins (87.72%)
 
-✍️ 1,921 lines written by AI, 61 lines written by hand (96.92% AI-written)
+✍️ 2,158 lines written by AI, 102 lines written by hand (95.49% AI-written)
 
-🔤 29,308,120 Input Tokens, 401,236 Output Tokens
+🔤 30,636,538 Input Tokens, 408,367 Output Tokens
 
-💵 $15.86 Estimated AI Cost This Week
+💵 $20.96 Estimated AI Cost This Week
 
-🧠 22 AI Sessions, 65 AI Prompts
+🧠 28 AI Sessions, 90 AI Prompts
 
-Qwen                     1,922 lines         █████████████████████████   100.00 % 
+Qwen                     1,376 lines         ████████████████░░░░░░░░░   63.53 % 
+Iq                       790 lines           █████████░░░░░░░░░░░░░░░░   36.47 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 96.92% of written lines came from AI
-📝 Concise Prompter — average 98 characters per prompt
+🤖 AI-Driven — 95.49% of written lines came from AI
+📝 Concise Prompter — average 100 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
-🚀 High AI Trust — 6.43% of changed lines were hand-edited
+🚀 High AI Trust — 8.26% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Shell** 
@@ -110,7 +112,7 @@ JavaScript               1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Stelzi79/Stelzi79/main/assets/bar_graph.png)
 
 
- Last Updated on 01/12/2026 17:01:28 UTC
+ Last Updated on 02/12/2026 22:23:26 UTC
 <!--END_SECTION:waka-->
 
 <!---
